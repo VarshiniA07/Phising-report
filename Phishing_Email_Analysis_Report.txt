@@ -1,0 +1,112 @@
+ ELEVATE LABS – CYBER SECURITY INTERNSHIP
+
+Task 2: Analyze a Phishing Email Sample
+
+ 1. Objective:
+      To identify phishing characteristics in a suspicious email sample and understand common email-based cyber threats.
+
+ 2. Email Sample:
+       A simulated phishing email containing an account suspension warning was created for educational analysis.
+
+ 3. Sender Email Analysis:
+
+Sender Name: Account Support
+Email Address: security-alert@account-verification.example
+Domain: account-verification.example
+
+Observations:
+
+The sender uses a generic display name.
+The domain does not establish the identity of a legitimate organization.
+The sender's authenticity cannot be verified.
+The .example domain is reserved for documentation and is not a real email domain.
+
+Finding: The sender details are suspicious in this simulated example.
+
+
+ 4. Subject Line Analysis
+
+  Subject: URGENT! Your Account Will Be Suspended
+
+ Observations:
+
+Uses urgent language to create panic.
+Threatens account suspension.
+Pressures the recipient to take immediate action.
+
+Finding: The subject line uses fear and urgency, which are common phishing techniques.
+
+ 5. Email Body Analysis
+
+   Observations:
+
+Uses a generic greeting ("Dear Customer").
+Claims unusual account activity without providing details.
+Threatens permanent account suspension within 24 hours.
+Requests immediate account verification.
+Uses a suspicious verification link.
+
+Finding: The email uses fear, urgency and social engineering to encourage the recipient to click the link.
+
+ 6. Suspicious Link Analysis
+
+     Link: https://account-verification.example/login
+
+Observations:
+
+The domain is generic and does not identify a legitimate organization.
+The link is presented as an account verification page.
+The .example domain is reserved for documentation and cannot be used as a real public login website.
+
+Finding: The link is a simulated suspicious URL used for educational analysis.
+
+7. Attachment Analysis
+
+Observation:
+
+No attachments are present in the simulated email.
+Therefore, no attachment-based threats can be identified.
+
+Finding: No suspicious attachments were found.
+
+8. Spelling and Grammar Analysis
+
+ Observations:
+
+The email uses grammatically correct sentences.
+No major spelling mistakes are observed.
+The language is designed to create urgency and fear.
+
+Finding: The absence of spelling mistakes does not guarantee that an email is legitimate.
+
+ 9. Email Header Analysis
+
+Observation:
+
+The sample is a simulated email created for educational purposes.
+Original email headers are not available.
+Therefore, sender IP address, SPF, DKIM and DMARC authentication results cannot be verified.
+
+Finding: Header authentication analysis could not be performed because the original email headers were unavailable.
+
+ 10. Summary of Phishing Indicators
+
+| Indicator          | Observation                 |
+| ------------------ | --------------------------- |
+| Suspicious sender  | Generic sender identity     |
+| Urgent subject     | Account suspension threat   |
+| Generic greeting   | Dear Customer               |
+| Social engineering | Creates fear and urgency    |
+| Suspicious URL     | Generic verification domain |
+| Attachments        | None                        |
+| Grammar errors     | None observed               |
+| Email headers      | Not available               |
+
+ 11. Conclusion
+
+This task helped identify common phishing characteristics in a simulated email sample. The analysis highlighted suspicious sender details, urgency-based language, generic greetings and suspicious verification links.
+
+It also demonstrated the importance of checking email authenticity before responding to suspicious messages or clicking links.
+
+Note: This is a simulated educational analysis. No real phishing email was sent or accessed.
+
